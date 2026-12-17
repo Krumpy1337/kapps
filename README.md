@@ -1,10 +1,8 @@
 # kapps
 
-Coreutils, shell utilities, editor, and desktop applications for kOS, written in pure K.
+Userland utilities, shell, editor, and desktop apps for kOS.
 
-## Layout
-
-- `coreutils/` — `touch`, `cp`, `mv`, `wc`, `head`, `grep`, `df`, `free`, `htop`, `tree`, `hexdump`, `calc`, `chmod`, `sudo`, `kfetch`
-- `editor/` — `ked` modal text editor
-- `shell/` — `ksh` command shell
-- `desktop/` — `kterm`, `kweb`, Workspace Files, Calculator, and System Monitor for `kwm`
+- `coreutils/`: `touch`, `cp`, `mv`, `wc`, `head`, `grep`, `df`, `free`, `htop`, `tree`, `hexdump`, `calc`, `chmod`, `sudo`, `kfetch`
+- `shell/`: `ksh`
+- `editor/`: `ked` modal text editor
+- `desktop/`: `kterm`, `kweb`, file manager, calculator, and system monitor for `kwm`
